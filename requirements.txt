@@ -1,0 +1,5 @@
+torch
+transformers>=4.53
+accelerate
+tqdm
+kvpress
